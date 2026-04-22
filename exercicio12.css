@@ -1,0 +1,10 @@
+button {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    transition: background-color 0.5s;
+}
+
+button:hover {
+    background-color: blue;
+}
